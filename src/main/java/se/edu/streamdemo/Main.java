@@ -53,4 +53,11 @@ public class Main {
         }
     }
 
+    public static void printDeadlinesUsingStreams(ArrayList<Task> tasks) {
+        System.out.println("Printing deadlines using streams...");
+        tasks.stream() // create stream
+                .filter((t) -> t instanceof Deadline) // lambda to filter
+                .forEach(System.out::println); //terminal operation
+    }
+
 }
